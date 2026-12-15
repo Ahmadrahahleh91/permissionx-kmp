@@ -1,0 +1,20 @@
+<resources>
+    <string name="permissionx_action_allow">허용</string>
+    <string name="permissionx_action_open_settings">설정 열기</string>
+    <string name="permissionx_action_manage_access">접근 관리</string>
+    <string name="permissionx_action_continue">계속</string>
+    <string name="permissionx_action_not_now">나중에</string>
+    <string name="permissionx_action_try_again">다시 시도</string>
+    <string name="permissionx_recovery_title">권한</string>
+    <string name="permissionx_rationale_title">권한이 필요합니다</string>
+    <string name="permissionx_rationale_before_description">이 기능에는 %1$s 권한이 필요합니다. 계속해서 시스템에 권한을 요청하세요.</string>
+    <string name="permissionx_rationale_description">이 기능에는 %1$s 권한이 필요합니다. 계속해서 시스템에 다시 권한을 요청하세요.</string>
+    <string name="permissionx_settings_title">설정에서 권한 사용</string>
+    <string name="permissionx_settings_description">시스템에서 %1$s 권한 대화상자를 더 이상 표시할 수 없습니다. 설정에서 권한을 사용 설정하세요.</string>
+    <string name="permissionx_status_allowed">허용됨</string>
+    <string name="permissionx_status_not_required">이 기기에서는 필요하지 않음</string>
+    <string name="permissionx_status_denied">허용되지 않음</string>
+    <string name="permissionx_status_limited">제한된 접근</string>
+    <string name="permissionx_status_misconfigured">앱 설정을 확인해야 합니다</string>
+    <string name="permissionx_status_unavailable">이 기기에서 사용할 수 없음</string>
+</resources>

@@ -1,0 +1,625 @@
+public final class io.github.ahmadrahahleh91.permissionx.compose.AndroidPermissionPlatform implements io.github.ahmadrahahleh91.permissionx.compose.PermissionPlatform {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.compose.AndroidPermissionPlatform(io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionChecker, io.github.ahmadrahahleh91.permissionx.android.PermissionSettingsNavigator, android.app.Activity);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionChecker;Lio/github/ahmadrahahleh91/permissionx/android/PermissionSettingsNavigator;Landroid/app/Activity;)V
+
+  public io.github.ahmadrahahleh91.permissionx.PermissionStatus check(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution resolution(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution;
+
+  public java.util.List<io.github.ahmadrahahleh91.permissionx.ConfigurationIssue> manifestIssues(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Ljava/util/List;
+
+  public java.util.List<java.lang.String> runtimePermissions(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Ljava/util/List;
+
+  public void markRequestStarted(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)V
+
+  public boolean openSettings(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionManager implements io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptState {
+  public static final io.github.ahmadrahahleh91.permissionx.compose.PermissionManager$Companion Companion;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager$Companion;
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionManager(io.github.ahmadrahahleh91.permissionx.compose.PermissionPlatform, java.lang.String, io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerSnapshot, kotlin.jvm.functions.Function1<? super io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerSnapshot, kotlin.Unit>);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionPlatform;Ljava/lang/String;Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManagerSnapshot;Lkotlin/jvm/functions/Function1;)V
+
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionManager(io.github.ahmadrahahleh91.permissionx.compose.PermissionPlatform, java.lang.String, io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerSnapshot, kotlin.jvm.functions.Function1, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionPlatform;Ljava/lang/String;Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManagerSnapshot;Lkotlin/jvm/functions/Function1;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+  public io.github.ahmadrahahleh91.permissionx.PermissionPrompt getPendingPrompt();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt;
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionStatus status(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionStatus refresh(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public final void request(java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, kotlin.jvm.functions.Function1<? super io.github.ahmadrahahleh91.permissionx.PermissionsResult, kotlin.Unit>);
+    descriptor: (Ljava/util/Set;Ljava/util/Set;Lkotlin/jvm/functions/Function1;)V
+
+  public static void request$default(io.github.ahmadrahahleh91.permissionx.compose.PermissionManager, java.util.Set, java.util.Set, kotlin.jvm.functions.Function1, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;Ljava/util/Set;Ljava/util/Set;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+
+  public final void request(java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, boolean, kotlin.jvm.functions.Function1<? super io.github.ahmadrahahleh91.permissionx.PermissionsResult, kotlin.Unit>);
+    descriptor: (Ljava/util/Set;Ljava/util/Set;ZLkotlin/jvm/functions/Function1;)V
+
+  public static void request$default(io.github.ahmadrahahleh91.permissionx.compose.PermissionManager, java.util.Set, java.util.Set, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;Ljava/util/Set;Ljava/util/Set;ZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+
+  public final void request$permissionx_compose(java.lang.String, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, boolean, kotlin.jvm.functions.Function1<? super io.github.ahmadrahahleh91.permissionx.PermissionsResult, kotlin.Unit>);
+    descriptor: (Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;ZLkotlin/jvm/functions/Function1;)V
+
+  public static void request$permissionx_compose$default(io.github.ahmadrahahleh91.permissionx.compose.PermissionManager, java.lang.String, java.util.Set, java.util.Set, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;ZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+
+  public void confirmPrompt();
+    descriptor: ()V
+
+  public final void confirmPrompt$permissionx_compose(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  public void dismissPrompt();
+    descriptor: ()V
+
+  public final void dismissPrompt$permissionx_compose(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  public boolean openSettings(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+
+  public final boolean openSettings$permissionx_compose(java.lang.String, io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Ljava/lang/String;Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionPrompt prompt$permissionx_compose(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt;
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionsResult result$permissionx_compose(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/PermissionsResult;
+
+  public final void updatePlatform$permissionx_compose(io.github.ahmadrahahleh91.permissionx.compose.PermissionPlatform);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionPlatform;)V
+
+  public final void attach$permissionx_compose(java.lang.Object, androidx.activity.result.ActivityResultRegistry);
+    descriptor: (Ljava/lang/Object;Landroidx/activity/result/ActivityResultRegistry;)V
+
+  public final void detach$permissionx_compose(java.lang.Object, androidx.activity.result.ActivityResultRegistry);
+    descriptor: (Ljava/lang/Object;Landroidx/activity/result/ActivityResultRegistry;)V
+
+  public final void onResume$permissionx_compose(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)V
+
+  public final void onResume$permissionx_compose();
+    descriptor: ()V
+
+  public final void bindRuntimeLauncher$permissionx_compose(kotlin.jvm.functions.Function1<? super java.lang.String[], kotlin.Unit>);
+    descriptor: (Lkotlin/jvm/functions/Function1;)V
+
+  public final void onRuntimeResult$permissionx_compose();
+    descriptor: ()V
+
+  public final void close$permissionx_compose();
+    descriptor: ()V
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionManager$Companion {
+  public final io.github.ahmadrahahleh91.permissionx.compose.PermissionManager preview(java.util.Map<io.github.ahmadrahahleh91.permissionx.PermissionId, ? extends io.github.ahmadrahahleh91.permissionx.PermissionStatus>, java.util.Set<io.github.ahmadrahahleh91.permissionx.PermissionId>);
+    descriptor: (Ljava/util/Map;Ljava/util/Set;)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;
+
+  public static io.github.ahmadrahahleh91.permissionx.compose.PermissionManager preview$default(io.github.ahmadrahahleh91.permissionx.compose.PermissionManager$Companion, java.util.Map, java.util.Set, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager$Companion;Ljava/util/Map;Ljava/util/Set;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;
+
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionManager$Companion(kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+final class io.github.ahmadrahahleh91.permissionx.compose.PermissionManager$PendingRequest {
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionManager$PendingRequest(java.lang.String, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, boolean, java.util.List<io.github.ahmadrahahleh91.permissionx.Permission>, java.util.List<kotlin.jvm.functions.Function1<io.github.ahmadrahahleh91.permissionx.PermissionsResult, kotlin.Unit>>, java.util.Map<io.github.ahmadrahahleh91.permissionx.PermissionId, io.github.ahmadrahahleh91.permissionx.Permission>);
+    descriptor: (Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;ZLjava/util/List;Ljava/util/List;Ljava/util/Map;)V
+
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionManager$PendingRequest(java.lang.String, java.util.Set, java.util.Set, boolean, java.util.List, java.util.List, java.util.Map, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;ZLjava/util/List;Ljava/util/List;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+  public final java.lang.String getOwnerKey();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.util.Set<io.github.ahmadrahahleh91.permissionx.Permission> getRequired();
+    descriptor: ()Ljava/util/Set;
+
+  public final java.util.Set<io.github.ahmadrahahleh91.permissionx.Permission> getOptional();
+    descriptor: ()Ljava/util/Set;
+
+  public final boolean getShowRationaleBeforeRequest();
+    descriptor: ()Z
+
+  public final java.util.List<io.github.ahmadrahahleh91.permissionx.Permission> getRemaining();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<kotlin.jvm.functions.Function1<io.github.ahmadrahahleh91.permissionx.PermissionsResult, kotlin.Unit>> getCallbacks();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.Map<io.github.ahmadrahahleh91.permissionx.PermissionId, io.github.ahmadrahahleh91.permissionx.Permission> getBlockedBy();
+    descriptor: ()Ljava/util/Map;
+
+  public final boolean sameRequest(java.lang.String, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, boolean);
+    descriptor: (Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;Z)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerHolder extends androidx.lifecycle.ViewModel {
+  public static final int $stable;
+    descriptor: I
+  public static final java.lang.String REGISTRY_KEY;
+    descriptor: Ljava/lang/String;
+  public static final java.lang.String MANAGER_STATE;
+    descriptor: Ljava/lang/String;
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerHolder(androidx.lifecycle.SavedStateHandle);
+    descriptor: (Landroidx/lifecycle/SavedStateHandle;)V
+
+  public final io.github.ahmadrahahleh91.permissionx.compose.PermissionManager manager(io.github.ahmadrahahleh91.permissionx.compose.PermissionPlatform);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionPlatform;)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;
+
+  protected void onCleared();
+    descriptor: ()V
+}
+final class io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerHolder$Companion {
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerHolder$Companion(kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerSnapshot implements java.io.Serializable {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerSnapshot(io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot, java.util.List<io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot>, java.util.List<java.lang.String>, java.lang.String, java.lang.String, java.lang.String, java.util.List<java.lang.String>);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionRequestSnapshot;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+
+  public final io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot getActive();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/compose/PermissionRequestSnapshot;
+
+  public final java.util.List<io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot> getPending();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> getRuntimeBatch();
+    descriptor: ()Ljava/util/List;
+
+  public final java.lang.String getAwaitingSettings();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getPromptOwner();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getPromptKind();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.util.List<java.lang.String> getPromptPermissions();
+    descriptor: ()Ljava/util/List;
+
+  public final io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot component1();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/compose/PermissionRequestSnapshot;
+
+  public final java.util.List<io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot> component2();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> component3();
+    descriptor: ()Ljava/util/List;
+
+  public final java.lang.String component4();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component5();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String component6();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.util.List<java.lang.String> component7();
+    descriptor: ()Ljava/util/List;
+
+  public final io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerSnapshot copy(io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot, java.util.List<io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot>, java.util.List<java.lang.String>, java.lang.String, java.lang.String, java.lang.String, java.util.List<java.lang.String>);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionRequestSnapshot;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManagerSnapshot;
+
+  public static io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerSnapshot copy$default(io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerSnapshot, io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot, java.util.List, java.util.List, java.lang.String, java.lang.String, java.lang.String, java.util.List, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManagerSnapshot;Lio/github/ahmadrahahleh91/permissionx/compose/PermissionRequestSnapshot;Ljava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManagerSnapshot;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionManagerSnapshotKt {
+  public static final java.lang.String encodePermission(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Ljava/lang/String;
+
+  public static final io.github.ahmadrahahleh91.permissionx.Permission decodePermission(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/Permission;
+}
+public interface io.github.ahmadrahahleh91.permissionx.compose.PermissionPlatform {
+  public abstract io.github.ahmadrahahleh91.permissionx.PermissionStatus check(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public abstract io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution resolution(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution;
+
+  public abstract java.util.List<io.github.ahmadrahahleh91.permissionx.ConfigurationIssue> manifestIssues(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Ljava/util/List;
+
+  public abstract java.util.List<java.lang.String> runtimePermissions(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Ljava/util/List;
+
+  public abstract void markRequestStarted(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)V
+
+  public abstract boolean openSettings(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptConfiguration {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptConfiguration(boolean, java.lang.String, java.lang.String, kotlin.jvm.functions.Function3<? super io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptScope, ? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, java.lang.String, java.lang.String, kotlin.jvm.functions.Function3<? super io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptScope, ? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, java.lang.String, java.lang.String, kotlin.jvm.functions.Function3<? super io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptScope, ? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>);
+    descriptor: (ZLjava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function3;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function3;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function3;)V
+
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptConfiguration(boolean, java.lang.String, java.lang.String, kotlin.jvm.functions.Function3, java.lang.String, java.lang.String, kotlin.jvm.functions.Function3, java.lang.String, java.lang.String, kotlin.jvm.functions.Function3, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (ZLjava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function3;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function3;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function3;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+  public final boolean getShowRationaleBeforeRequest();
+    descriptor: ()Z
+
+  public final java.lang.String getRationaleBeforeTitle();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getRationaleBeforeDescription();
+    descriptor: ()Ljava/lang/String;
+
+  public final kotlin.jvm.functions.Function3<io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getRationaleBeforeContent();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+
+  public final java.lang.String getRationaleTitle();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getRationaleDescription();
+    descriptor: ()Ljava/lang/String;
+
+  public final kotlin.jvm.functions.Function3<io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getRationaleContent();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+
+  public final java.lang.String getSettingsTitle();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.lang.String getSettingsDescription();
+    descriptor: ()Ljava/lang/String;
+
+  public final kotlin.jvm.functions.Function3<io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptScope, androidx.compose.runtime.Composer, java.lang.Integer, kotlin.Unit> getSettingsContent();
+    descriptor: ()Lkotlin/jvm/functions/Function3;
+
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptConfiguration();
+    descriptor: ()V
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptScope {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptScope(io.github.ahmadrahahleh91.permissionx.PermissionPrompt, io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptState);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt;Lio/github/ahmadrahahleh91/permissionx/compose/PermissionPromptState;)V
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionPrompt getPrompt();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt;
+
+  public final void confirm();
+    descriptor: ()V
+
+  public final void dismiss();
+    descriptor: ()V
+}
+public interface io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptState {
+  public abstract io.github.ahmadrahahleh91.permissionx.PermissionPrompt getPendingPrompt();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt;
+
+  public abstract void confirmPrompt();
+    descriptor: ()V
+
+  public abstract void dismissPrompt();
+    descriptor: ()V
+
+  public abstract boolean openSettings(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot implements java.io.Serializable {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot(java.lang.String, java.util.List<java.lang.String>, java.util.List<java.lang.String>, java.util.List<java.lang.String>, java.util.List<java.lang.String>, java.util.List<java.lang.String>, boolean);
+    descriptor: (Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Z)V
+
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot(java.lang.String, java.util.List, java.util.List, java.util.List, java.util.List, java.util.List, boolean, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+  public final java.lang.String getOwnerKey();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.util.List<java.lang.String> getRequired();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> getOptional();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> getRemaining();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> getBlockedIds();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> getBlockedPermissions();
+    descriptor: ()Ljava/util/List;
+
+  public final boolean getShowRationaleBeforeRequest();
+    descriptor: ()Z
+
+  public final java.lang.String component1();
+    descriptor: ()Ljava/lang/String;
+
+  public final java.util.List<java.lang.String> component2();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> component3();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> component4();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> component5();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> component6();
+    descriptor: ()Ljava/util/List;
+
+  public final boolean component7();
+    descriptor: ()Z
+
+  public final io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot copy(java.lang.String, java.util.List<java.lang.String>, java.util.List<java.lang.String>, java.util.List<java.lang.String>, java.util.List<java.lang.String>, java.util.List<java.lang.String>, boolean);
+    descriptor: (Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Z)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionRequestSnapshot;
+
+  public static io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot copy$default(io.github.ahmadrahahleh91.permissionx.compose.PermissionRequestSnapshot, java.lang.String, java.util.List, java.util.List, java.util.List, java.util.List, java.util.List, boolean, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionRequestSnapshot;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ZILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionRequestSnapshot;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionState implements io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptState {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionState(io.github.ahmadrahahleh91.permissionx.compose.PermissionManager, java.lang.String, io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;Ljava/lang/String;Lio/github/ahmadrahahleh91/permissionx/Permission;)V
+
+  public final io.github.ahmadrahahleh91.permissionx.Permission getPermission();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/Permission;
+
+  public final boolean getShowRationaleBeforeRequest();
+    descriptor: ()Z
+
+  public final void setShowRationaleBeforeRequest(boolean);
+    descriptor: (Z)V
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionStatus getStatus();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public final boolean isGranted();
+    descriptor: ()Z
+
+  public final boolean getCanUse();
+    descriptor: ()Z
+
+  public final boolean isLimited();
+    descriptor: ()Z
+
+  public final boolean getNeedsRequest();
+    descriptor: ()Z
+
+  public final boolean getNeedsSettings();
+    descriptor: ()Z
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionResult getLastResult();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionResult;
+
+  public io.github.ahmadrahahleh91.permissionx.PermissionPrompt getPendingPrompt();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt;
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionStatus refresh();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public final void request(kotlin.jvm.functions.Function1<? super io.github.ahmadrahahleh91.permissionx.PermissionResult, kotlin.Unit>);
+    descriptor: (Lkotlin/jvm/functions/Function1;)V
+
+  public static void request$default(io.github.ahmadrahahleh91.permissionx.compose.PermissionState, kotlin.jvm.functions.Function1, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionState;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+
+  public final void request(boolean, kotlin.jvm.functions.Function1<? super io.github.ahmadrahahleh91.permissionx.PermissionResult, kotlin.Unit>);
+    descriptor: (ZLkotlin/jvm/functions/Function1;)V
+
+  public static void request$default(io.github.ahmadrahahleh91.permissionx.compose.PermissionState, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionState;ZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+
+  public void confirmPrompt();
+    descriptor: ()V
+
+  public void dismissPrompt();
+    descriptor: ()V
+
+  public boolean openSettings(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionStateKt {
+  public static final io.github.ahmadrahahleh91.permissionx.PermissionAction access$nextActionOrNull(io.github.ahmadrahahleh91.permissionx.PermissionStatus);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;)Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PermissionsState implements io.github.ahmadrahahleh91.permissionx.compose.PermissionPromptState {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.compose.PermissionsState(io.github.ahmadrahahleh91.permissionx.compose.PermissionManager, java.lang.String, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;Ljava/lang/String;Ljava/util/Set;Ljava/util/Set;)V
+
+  public final java.util.Set<io.github.ahmadrahahleh91.permissionx.Permission> getRequired();
+    descriptor: ()Ljava/util/Set;
+
+  public final java.util.Set<io.github.ahmadrahahleh91.permissionx.Permission> getOptional();
+    descriptor: ()Ljava/util/Set;
+
+  public final boolean getShowRationaleBeforeRequest();
+    descriptor: ()Z
+
+  public final void setShowRationaleBeforeRequest(boolean);
+    descriptor: (Z)V
+
+  public final java.util.Map<io.github.ahmadrahahleh91.permissionx.Permission, io.github.ahmadrahahleh91.permissionx.PermissionStatus> getStatuses();
+    descriptor: ()Ljava/util/Map;
+
+  public final boolean getAreRequiredGranted();
+    descriptor: ()Z
+
+  public final boolean getCanContinue();
+    descriptor: ()Z
+
+  public final java.util.Set<io.github.ahmadrahahleh91.permissionx.Permission> getDeniedRequired();
+    descriptor: ()Ljava/util/Set;
+
+  public final java.util.Set<io.github.ahmadrahahleh91.permissionx.Permission> getDeniedOptional();
+    descriptor: ()Ljava/util/Set;
+
+  public final java.util.Set<io.github.ahmadrahahleh91.permissionx.Permission> getSettingsRequired();
+    descriptor: ()Ljava/util/Set;
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionsResult getLastResult();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionsResult;
+
+  public io.github.ahmadrahahleh91.permissionx.PermissionPrompt getPendingPrompt();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt;
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionStatus status(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public final void refresh();
+    descriptor: ()V
+
+  public final void request(kotlin.jvm.functions.Function1<? super io.github.ahmadrahahleh91.permissionx.PermissionsResult, kotlin.Unit>);
+    descriptor: (Lkotlin/jvm/functions/Function1;)V
+
+  public static void request$default(io.github.ahmadrahahleh91.permissionx.compose.PermissionsState, kotlin.jvm.functions.Function1, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionsState;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+
+  public final void request(boolean, kotlin.jvm.functions.Function1<? super io.github.ahmadrahahleh91.permissionx.PermissionsResult, kotlin.Unit>);
+    descriptor: (ZLkotlin/jvm/functions/Function1;)V
+
+  public static void request$default(io.github.ahmadrahahleh91.permissionx.compose.PermissionsState, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/compose/PermissionsState;ZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+
+  public void confirmPrompt();
+    descriptor: ()V
+
+  public void dismissPrompt();
+    descriptor: ()V
+
+  public boolean openSettings(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.PreviewPermissionPlatform implements io.github.ahmadrahahleh91.permissionx.compose.PermissionPlatform {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.compose.PreviewPermissionPlatform(java.util.Map<io.github.ahmadrahahleh91.permissionx.PermissionId, ? extends io.github.ahmadrahahleh91.permissionx.PermissionStatus>, java.util.Set<io.github.ahmadrahahleh91.permissionx.PermissionId>);
+    descriptor: (Ljava/util/Map;Ljava/util/Set;)V
+
+  public io.github.ahmadrahahleh91.permissionx.PermissionStatus check(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution resolution(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution;
+
+  public java.util.List<io.github.ahmadrahahleh91.permissionx.ConfigurationIssue> manifestIssues(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Ljava/util/List;
+
+  public java.util.List<java.lang.String> runtimePermissions(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Ljava/util/List;
+
+  public void markRequestStarted(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)V
+
+  public boolean openSettings(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.RememberPermissionStateKt {
+  public static final io.github.ahmadrahahleh91.permissionx.compose.PermissionManager rememberPermissionManager(androidx.compose.runtime.Composer, int);
+    descriptor: (Landroidx/compose/runtime/Composer;I)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;
+
+  public static final io.github.ahmadrahahleh91.permissionx.compose.PermissionState rememberPermissionState(io.github.ahmadrahahleh91.permissionx.Permission, androidx.compose.runtime.Composer, int);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;Landroidx/compose/runtime/Composer;I)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionState;
+
+  public static final io.github.ahmadrahahleh91.permissionx.compose.PermissionState rememberPermissionState(io.github.ahmadrahahleh91.permissionx.Permission, io.github.ahmadrahahleh91.permissionx.compose.PermissionManager, androidx.compose.runtime.Composer, int);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;Landroidx/compose/runtime/Composer;I)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionState;
+
+  public static final io.github.ahmadrahahleh91.permissionx.compose.PermissionsState rememberPermissionsState(java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Ljava/util/Set;Ljava/util/Set;Landroidx/compose/runtime/Composer;II)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionsState;
+
+  public static final io.github.ahmadrahahleh91.permissionx.compose.PermissionsState rememberPermissionsState(java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, java.util.Set<? extends io.github.ahmadrahahleh91.permissionx.Permission>, io.github.ahmadrahahleh91.permissionx.compose.PermissionManager, androidx.compose.runtime.Composer, int, int);
+    descriptor: (Ljava/util/Set;Ljava/util/Set;Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;Landroidx/compose/runtime/Composer;II)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionsState;
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.RememberPermissionStateKt$rememberPermissionManager$1$1$observer$1 implements androidx.lifecycle.DefaultLifecycleObserver {
+  public void onResume(androidx.lifecycle.LifecycleOwner);
+    descriptor: (Landroidx/lifecycle/LifecycleOwner;)V
+
+  public void onCreate(androidx.lifecycle.LifecycleOwner);
+    descriptor: (Landroidx/lifecycle/LifecycleOwner;)V
+
+  public void onStart(androidx.lifecycle.LifecycleOwner);
+    descriptor: (Landroidx/lifecycle/LifecycleOwner;)V
+
+  public void onPause(androidx.lifecycle.LifecycleOwner);
+    descriptor: (Landroidx/lifecycle/LifecycleOwner;)V
+
+  public void onStop(androidx.lifecycle.LifecycleOwner);
+    descriptor: (Landroidx/lifecycle/LifecycleOwner;)V
+
+  public void onDestroy(androidx.lifecycle.LifecycleOwner);
+    descriptor: (Landroidx/lifecycle/LifecycleOwner;)V
+}
+public final class io.github.ahmadrahahleh91.permissionx.compose.RememberPermissionStateKt$rememberPermissionManager$lambda$6$0$$inlined$onDispose$1 implements androidx.compose.runtime.DisposableEffectResult {
+  public io.github.ahmadrahahleh91.permissionx.compose.RememberPermissionStateKt$rememberPermissionManager$lambda$6$0$$inlined$onDispose$1(androidx.lifecycle.LifecycleOwner, io.github.ahmadrahahleh91.permissionx.compose.RememberPermissionStateKt$rememberPermissionManager$1$1$observer$1, io.github.ahmadrahahleh91.permissionx.compose.PermissionManager, java.lang.Object, androidx.activity.result.ActivityResultRegistry);
+    descriptor: (Landroidx/lifecycle/LifecycleOwner;Lio/github/ahmadrahahleh91/permissionx/compose/RememberPermissionStateKt$rememberPermissionManager$1$1$observer$1;Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;Ljava/lang/Object;Landroidx/activity/result/ActivityResultRegistry;)V
+
+  public void dispose();
+    descriptor: ()V
+}
+final class io.github.ahmadrahahleh91.permissionx.compose.RememberPermissionStateKt$rememberPermissionState$1$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+final class io.github.ahmadrahahleh91.permissionx.compose.RememberPermissionStateKt$rememberPermissionsState$1$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/Object;
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    descriptor: (Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    descriptor: (Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    descriptor: (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+}
+

@@ -1,0 +1,41 @@
+public final class io.github.ahmadrahahleh91.permissionx.composetesting.PermissionPreviewKt {
+  public static final io.github.ahmadrahahleh91.permissionx.compose.PermissionManager previewPermissionManager(io.github.ahmadrahahleh91.permissionx.composetesting.PreviewPermissionStatus[], java.util.Set<io.github.ahmadrahahleh91.permissionx.PermissionId>);
+    descriptor: ([Lio/github/ahmadrahahleh91/permissionx/composetesting/PreviewPermissionStatus;Ljava/util/Set;)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;
+
+  public static io.github.ahmadrahahleh91.permissionx.compose.PermissionManager previewPermissionManager$default(io.github.ahmadrahahleh91.permissionx.composetesting.PreviewPermissionStatus[], java.util.Set, int, java.lang.Object);
+    descriptor: ([Lio/github/ahmadrahahleh91/permissionx/composetesting/PreviewPermissionStatus;Ljava/util/Set;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/compose/PermissionManager;
+}
+public final class io.github.ahmadrahahleh91.permissionx.composetesting.PreviewPermissionStatus {
+  public static final int $stable;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.composetesting.PreviewPermissionStatus(io.github.ahmadrahahleh91.permissionx.Permission, io.github.ahmadrahahleh91.permissionx.PermissionStatus);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;)V
+
+  public final io.github.ahmadrahahleh91.permissionx.Permission getPermission();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/Permission;
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionStatus getStatus();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public final io.github.ahmadrahahleh91.permissionx.Permission component1();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/Permission;
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionStatus component2();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public final io.github.ahmadrahahleh91.permissionx.composetesting.PreviewPermissionStatus copy(io.github.ahmadrahahleh91.permissionx.Permission, io.github.ahmadrahahleh91.permissionx.PermissionStatus);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;)Lio/github/ahmadrahahleh91/permissionx/composetesting/PreviewPermissionStatus;
+
+  public static io.github.ahmadrahahleh91.permissionx.composetesting.PreviewPermissionStatus copy$default(io.github.ahmadrahahleh91.permissionx.composetesting.PreviewPermissionStatus, io.github.ahmadrahahleh91.permissionx.Permission, io.github.ahmadrahahleh91.permissionx.PermissionStatus, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/composetesting/PreviewPermissionStatus;Lio/github/ahmadrahahleh91/permissionx/Permission;Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/composetesting/PreviewPermissionStatus;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+

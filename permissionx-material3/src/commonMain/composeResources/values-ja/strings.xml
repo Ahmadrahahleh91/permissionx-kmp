@@ -1,0 +1,20 @@
+<resources>
+    <string name="permissionx_action_allow">許可</string>
+    <string name="permissionx_action_open_settings">設定を開く</string>
+    <string name="permissionx_action_manage_access">アクセスを管理</string>
+    <string name="permissionx_action_continue">続行</string>
+    <string name="permissionx_action_not_now">今はしない</string>
+    <string name="permissionx_action_try_again">再試行</string>
+    <string name="permissionx_recovery_title">権限</string>
+    <string name="permissionx_rationale_title">権限が必要です</string>
+    <string name="permissionx_rationale_before_description">この機能には %1$s が必要です。続行して システムに権限をリクエストします。</string>
+    <string name="permissionx_rationale_description">この機能には %1$s が必要です。続行して システムにもう一度権限をリクエストします。</string>
+    <string name="permissionx_settings_title">設定で権限を有効にする</string>
+    <string name="permissionx_settings_description">システムは %1$s の権限ダイアログを表示できません。設定で有効にできます。</string>
+    <string name="permissionx_status_allowed">許可済み</string>
+    <string name="permissionx_status_not_required">この端末では不要</string>
+    <string name="permissionx_status_denied">許可されていません</string>
+    <string name="permissionx_status_limited">制限付きアクセス</string>
+    <string name="permissionx_status_misconfigured">アプリの設定を確認してください</string>
+    <string name="permissionx_status_unavailable">この端末では利用できません</string>
+</resources>

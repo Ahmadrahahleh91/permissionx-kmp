@@ -1,0 +1,9 @@
+<resources>
+    <string name="permissionx_action_allow">Consenti</string><string name="permissionx_action_open_settings">Apri impostazioni</string><string name="permissionx_action_manage_access">Gestisci accesso</string><string name="permissionx_action_continue">Continua</string><string name="permissionx_action_not_now">Non ora</string><string name="permissionx_action_try_again">Riprova</string><string name="permissionx_recovery_title">Autorizzazioni</string><string name="permissionx_rationale_title">Autorizzazione necessaria</string><string name="permissionx_rationale_before_description">Questa funzione richiede %1$s. Continua per chiedere l’autorizzazione al sistema.</string><string name="permissionx_rationale_description">Questa funzione richiede %1$s. Continua per chiedere di nuovo l’autorizzazione al sistema.</string><string name="permissionx_settings_title">Attiva l’autorizzazione nelle impostazioni</string><string name="permissionx_settings_description">Il sistema non può più mostrare la richiesta per %1$s. Puoi attivarla dalle impostazioni.</string>
+    <string name="permissionx_status_allowed">Consentito</string>
+    <string name="permissionx_status_not_required">Non necessario su questo dispositivo</string>
+    <string name="permissionx_status_denied">Non consentito</string>
+    <string name="permissionx_status_limited">Accesso limitato</string>
+    <string name="permissionx_status_misconfigured">Verifica la configurazione dell’app</string>
+    <string name="permissionx_status_unavailable">Non disponibile su questo dispositivo</string>
+</resources>

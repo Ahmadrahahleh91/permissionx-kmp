@@ -1,0 +1,9 @@
+<resources>
+    <string name="permissionx_action_allow">Izinkan</string><string name="permissionx_action_open_settings">Buka setelan</string><string name="permissionx_action_manage_access">Kelola akses</string><string name="permissionx_action_continue">Lanjutkan</string><string name="permissionx_action_not_now">Nanti saja</string><string name="permissionx_action_try_again">Coba lagi</string><string name="permissionx_recovery_title">Izin</string><string name="permissionx_rationale_title">Izin diperlukan</string><string name="permissionx_rationale_before_description">Fitur ini memerlukan %1$s. Lanjutkan untuk meminta izin kepada sistem.</string><string name="permissionx_rationale_description">Fitur ini memerlukan %1$s. Lanjutkan untuk meminta izin kepada sistem lagi.</string><string name="permissionx_settings_title">Aktifkan izin di Setelan</string><string name="permissionx_settings_description">Sistem tidak lagi dapat menampilkan dialog izin untuk %1$s. Anda dapat mengaktifkannya di Setelan.</string>
+    <string name="permissionx_status_allowed">Diizinkan</string>
+    <string name="permissionx_status_not_required">Tidak diperlukan di perangkat ini</string>
+    <string name="permissionx_status_denied">Tidak diizinkan</string>
+    <string name="permissionx_status_limited">Akses terbatas</string>
+    <string name="permissionx_status_misconfigured">Konfigurasi aplikasi perlu diperiksa</string>
+    <string name="permissionx_status_unavailable">Tidak tersedia di perangkat ini</string>
+</resources>

@@ -1,0 +1,20 @@
+<resources>
+    <string name="permissionx_action_allow">İzin ver</string>
+    <string name="permissionx_action_open_settings">Ayarları aç</string>
+    <string name="permissionx_action_manage_access">Erişimi yönet</string>
+    <string name="permissionx_action_continue">Devam et</string>
+    <string name="permissionx_action_not_now">Şimdi değil</string>
+    <string name="permissionx_action_try_again">Tekrar dene</string>
+    <string name="permissionx_recovery_title">İzinler</string>
+    <string name="permissionx_rationale_title">İzin gerekli</string>
+    <string name="permissionx_rationale_before_description">Bu özellik için %1$s izni gerekli. Sistemden izin istemek için devam edin.</string>
+    <string name="permissionx_rationale_description">Bu özellik için %1$s izni gerekli. Sistemden yeniden izin istemek için devam edin.</string>
+    <string name="permissionx_settings_title">İzni Ayarlar’dan etkinleştirin</string>
+    <string name="permissionx_settings_description">Sistem, %1$s için izin iletişim kutusunu artık gösteremiyor. İzni Ayarlar’dan etkinleştirebilirsiniz.</string>
+    <string name="permissionx_status_allowed">İzin verildi</string>
+    <string name="permissionx_status_not_required">Bu cihazda gerekli değil</string>
+    <string name="permissionx_status_denied">İzin verilmedi</string>
+    <string name="permissionx_status_limited">Sınırlı erişim</string>
+    <string name="permissionx_status_misconfigured">Uygulama yapılandırmasıyla ilgilenilmesi gerekiyor</string>
+    <string name="permissionx_status_unavailable">Bu cihazda kullanılamıyor</string>
+</resources>

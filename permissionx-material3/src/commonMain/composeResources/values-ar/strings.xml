@@ -1,0 +1,20 @@
+<resources>
+    <string name="permissionx_action_allow">سماح</string>
+    <string name="permissionx_action_open_settings">فتح الإعدادات</string>
+    <string name="permissionx_action_manage_access">إدارة الوصول</string>
+    <string name="permissionx_action_continue">متابعة</string>
+    <string name="permissionx_action_not_now">ليس الآن</string>
+    <string name="permissionx_action_try_again">إعادة المحاولة</string>
+    <string name="permissionx_recovery_title">الصلاحيات</string>
+    <string name="permissionx_rationale_title">الصلاحية مطلوبة</string>
+    <string name="permissionx_rationale_before_description">تحتاج هذه الميزة إلى %1$s. تابع لطلب الإذن من النظام.</string>
+    <string name="permissionx_rationale_description">تحتاج هذه الميزة إلى %1$s. تابع لطلب الإذن من النظام مرة أخرى.</string>
+    <string name="permissionx_settings_title">فعّل الصلاحية من الإعدادات</string>
+    <string name="permissionx_settings_description">لم يعد النظام يعرض نافذة الإذن لـ %1$s. يمكنك تفعيلها من الإعدادات.</string>
+    <string name="permissionx_status_allowed">مسموح</string>
+    <string name="permissionx_status_not_required">غير مطلوبة على هذا الجهاز</string>
+    <string name="permissionx_status_denied">غير مسموح</string>
+    <string name="permissionx_status_limited">وصول محدود</string>
+    <string name="permissionx_status_misconfigured">إعداد التطبيق يحتاج إلى مراجعة</string>
+    <string name="permissionx_status_unavailable">غير متاحة على هذا الجهاز</string>
+</resources>

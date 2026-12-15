@@ -1,0 +1,9 @@
+<resources>
+    <string name="permissionx_action_allow">Permitir</string><string name="permissionx_action_open_settings">Abrir configurações</string><string name="permissionx_action_manage_access">Gerenciar acesso</string><string name="permissionx_action_continue">Continuar</string><string name="permissionx_action_not_now">Agora não</string><string name="permissionx_action_try_again">Tentar novamente</string><string name="permissionx_recovery_title">Permissões</string><string name="permissionx_rationale_title">Permissão necessária</string><string name="permissionx_rationale_before_description">Este recurso precisa de %1$s. Continue para solicitar a permissão ao sistema.</string><string name="permissionx_rationale_description">Este recurso precisa de %1$s. Continue para solicitar novamente a permissão ao sistema.</string><string name="permissionx_settings_title">Ative a permissão nas configurações</string><string name="permissionx_settings_description">O sistema não pode mais mostrar a solicitação de %1$s. Você pode ativá-la nas configurações.</string>
+    <string name="permissionx_status_allowed">Permitido</string>
+    <string name="permissionx_status_not_required">Não é necessário neste dispositivo</string>
+    <string name="permissionx_status_denied">Não permitido</string>
+    <string name="permissionx_status_limited">Acesso limitado</string>
+    <string name="permissionx_status_misconfigured">Verifique a configuração do aplicativo</string>
+    <string name="permissionx_status_unavailable">Indisponível neste dispositivo</string>
+</resources>

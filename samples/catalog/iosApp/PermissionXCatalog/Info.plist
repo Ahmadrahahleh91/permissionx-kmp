@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Test camera authorization for a scanner example. No photos are captured.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Test contact authorization. No contacts are read.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Test foreground location authorization. No location is collected.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Test microphone authorization for a voice message example. No audio is recorded.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Test photo library access status. No photos are read.</string>
+	<key>UILaunchScreen</key>
+	<dict/>
+</dict>
+</plist>

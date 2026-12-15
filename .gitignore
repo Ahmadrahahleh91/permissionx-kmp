@@ -1,0 +1,22 @@
+.DS_Store
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+gradle/publish.properties
+
+# Generated local files and release secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.gpg
+*.pgp
+*.asc
+*.pem
+*.key
+xcuserdata/
+*.xcuserstate

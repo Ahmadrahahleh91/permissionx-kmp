@@ -1,0 +1,9 @@
+<resources>
+    <string name="permissionx_action_allow">Zezwól</string><string name="permissionx_action_open_settings">Otwórz ustawienia</string><string name="permissionx_action_manage_access">Zarządzaj dostępem</string><string name="permissionx_action_continue">Kontynuuj</string><string name="permissionx_action_not_now">Nie teraz</string><string name="permissionx_action_try_again">Spróbuj ponownie</string><string name="permissionx_recovery_title">Uprawnienia</string><string name="permissionx_rationale_title">Wymagane uprawnienie</string><string name="permissionx_rationale_before_description">Ta funkcja wymaga %1$s. Kontynuuj, aby poprosić system o uprawnienie.</string><string name="permissionx_rationale_description">Ta funkcja wymaga %1$s. Kontynuuj, aby ponownie poprosić system o uprawnienie.</string><string name="permissionx_settings_title">Włącz uprawnienie w ustawieniach</string><string name="permissionx_settings_description">System nie może już wyświetlić prośby o %1$s. Możesz włączyć je w ustawieniach.</string>
+    <string name="permissionx_status_allowed">Zezwolono</string>
+    <string name="permissionx_status_not_required">Nie jest wymagane na tym urządzeniu</string>
+    <string name="permissionx_status_denied">Nie zezwolono</string>
+    <string name="permissionx_status_limited">Ograniczony dostęp</string>
+    <string name="permissionx_status_misconfigured">Konfiguracja aplikacji wymaga sprawdzenia</string>
+    <string name="permissionx_status_unavailable">Niedostępne na tym urządzeniu</string>
+</resources>

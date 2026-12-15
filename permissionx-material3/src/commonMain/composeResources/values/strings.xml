@@ -1,0 +1,20 @@
+<resources>
+    <string name="permissionx_action_allow">Allow</string>
+    <string name="permissionx_action_open_settings">Open settings</string>
+    <string name="permissionx_action_manage_access">Manage access</string>
+    <string name="permissionx_action_continue">Continue</string>
+    <string name="permissionx_action_not_now">Not now</string>
+    <string name="permissionx_action_try_again">Try again</string>
+    <string name="permissionx_recovery_title">Permissions</string>
+    <string name="permissionx_rationale_title">Permission needed</string>
+    <string name="permissionx_rationale_before_description">%1$s is needed for this feature. Continue to ask the system.</string>
+    <string name="permissionx_rationale_description">%1$s is needed for this feature. Continue to ask the system again.</string>
+    <string name="permissionx_settings_title">Enable permission in Settings</string>
+    <string name="permissionx_settings_description">The system can no longer show the permission dialog for %1$s. You can enable it from Settings.</string>
+    <string name="permissionx_status_allowed">Allowed</string>
+    <string name="permissionx_status_not_required">Not required on this device</string>
+    <string name="permissionx_status_denied">Not allowed</string>
+    <string name="permissionx_status_limited">Limited access</string>
+    <string name="permissionx_status_misconfigured">App configuration needs attention</string>
+    <string name="permissionx_status_unavailable">Unavailable on this device</string>
+</resources>

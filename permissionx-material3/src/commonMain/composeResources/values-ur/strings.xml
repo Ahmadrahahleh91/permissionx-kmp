@@ -1,0 +1,9 @@
+<resources>
+    <string name="permissionx_action_allow">اجازت دیں</string><string name="permissionx_action_open_settings">سیٹنگز کھولیں</string><string name="permissionx_action_manage_access">رسائی کا نظم کریں</string><string name="permissionx_action_continue">جاری رکھیں</string><string name="permissionx_action_not_now">ابھی نہیں</string><string name="permissionx_action_try_again">دوبارہ کوشش کریں</string><string name="permissionx_recovery_title">اجازتیں</string><string name="permissionx_rationale_title">اجازت درکار ہے</string><string name="permissionx_rationale_before_description">اس خصوصیت کے لیے %1$s درکار ہے۔ سسٹم سے اجازت مانگنے کے لیے جاری رکھیں۔</string><string name="permissionx_rationale_description">اس خصوصیت کے لیے %1$s درکار ہے۔ سسٹم سے دوبارہ اجازت مانگنے کے لیے جاری رکھیں۔</string><string name="permissionx_settings_title">سیٹنگز میں اجازت فعال کریں</string><string name="permissionx_settings_description">سسٹم اب %1$s کے لیے اجازت کا مکالمہ نہیں دکھا سکتا۔ آپ اسے سیٹنگز میں فعال کر سکتے ہیں۔</string>
+    <string name="permissionx_status_allowed">اجازت ہے</string>
+    <string name="permissionx_status_not_required">اس آلے پر ضروری نہیں</string>
+    <string name="permissionx_status_denied">اجازت نہیں ہے</string>
+    <string name="permissionx_status_limited">محدود رسائی</string>
+    <string name="permissionx_status_misconfigured">ایپ کی ترتیب چیک کریں</string>
+    <string name="permissionx_status_unavailable">اس آلے پر دستیاب نہیں</string>
+</resources>

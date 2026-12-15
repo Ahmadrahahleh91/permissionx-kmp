@@ -1,0 +1,9 @@
+<resources>
+    <string name="permissionx_action_allow">अनुमति दें</string><string name="permissionx_action_open_settings">सेटिंग खोलें</string><string name="permissionx_action_manage_access">ऐक्सेस प्रबंधित करें</string><string name="permissionx_action_continue">जारी रखें</string><string name="permissionx_action_not_now">अभी नहीं</string><string name="permissionx_action_try_again">फिर से कोशिश करें</string><string name="permissionx_recovery_title">अनुमतियां</string><string name="permissionx_rationale_title">अनुमति आवश्यक है</string><string name="permissionx_rationale_before_description">इस सुविधा के लिए %1$s आवश्यक है। सिस्टम से अनुमति मांगने के लिए जारी रखें।</string><string name="permissionx_rationale_description">इस सुविधा के लिए %1$s आवश्यक है। सिस्टम से फिर से अनुमति मांगने के लिए जारी रखें।</string><string name="permissionx_settings_title">सेटिंग में अनुमति सक्षम करें</string><string name="permissionx_settings_description">सिस्टम अब %1$s के लिए अनुमति संवाद नहीं दिखा सकता। इसे सेटिंग में सक्षम करें।</string>
+    <string name="permissionx_status_allowed">अनुमति है</string>
+    <string name="permissionx_status_not_required">इस डिवाइस पर आवश्यक नहीं</string>
+    <string name="permissionx_status_denied">अनुमति नहीं है</string>
+    <string name="permissionx_status_limited">सीमित ऐक्सेस</string>
+    <string name="permissionx_status_misconfigured">ऐप का कॉन्फ़िगरेशन जाँचें</string>
+    <string name="permissionx_status_unavailable">इस डिवाइस पर उपलब्ध नहीं</string>
+</resources>

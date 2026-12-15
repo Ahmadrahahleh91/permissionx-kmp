@@ -1,0 +1,619 @@
+public abstract interface class io/github/ahmadrahahleh91/permissionx/ConfigurationIssue {
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/ConfigurationIssue$IncompatibleManifestDeclaration : io/github/ahmadrahahleh91/permissionx/ConfigurationIssue {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$IncompatibleManifestDeclaration;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$IncompatibleManifestDeclaration;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$IncompatibleManifestDeclaration;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPermission ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingAnyManifestPermission : io/github/ahmadrahahleh91/permissionx/ConfigurationIssue {
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingAnyManifestPermission;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingAnyManifestPermission;Ljava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingAnyManifestPermission;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPermissions ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingManifestPermission : io/github/ahmadrahahleh91/permissionx/ConfigurationIssue {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingManifestPermission;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingManifestPermission;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingManifestPermission;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPermission ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingPrerequisite : io/github/ahmadrahahleh91/permissionx/ConfigurationIssue {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingPrerequisite;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingPrerequisite;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue$MissingPrerequisite;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDetail ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/InMemoryPermissionRequestHistory : io/github/ahmadrahahleh91/permissionx/PermissionRequestHistory {
+	public fun <init> ()V
+	public fun hasRequested (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+	public fun markRequested (Lio/github/ahmadrahahleh91/permissionx/Permission;)V
+}
+
+public abstract interface class io/github/ahmadrahahleh91/permissionx/LimitedPermission {
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/LimitedPermission$ApproximateLocation : io/github/ahmadrahahleh91/permissionx/LimitedPermission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/LimitedPermission$ApproximateLocation;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/LimitedPermission$PlatformDefined : io/github/ahmadrahahleh91/permissionx/LimitedPermission {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/LimitedPermission$PlatformDefined;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/LimitedPermission$PlatformDefined;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/LimitedPermission$PlatformDefined;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDetail ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/LimitedPermission$SelectedVisualMedia : io/github/ahmadrahahleh91/permissionx/LimitedPermission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/LimitedPermission$SelectedVisualMedia;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/LocationPrecision : java/lang/Enum {
+	public static final field Approximate Lio/github/ahmadrahahleh91/permissionx/LocationPrecision;
+	public static final field Precise Lio/github/ahmadrahahleh91/permissionx/LocationPrecision;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/LocationPrecision;
+	public static fun values ()[Lio/github/ahmadrahahleh91/permissionx/LocationPrecision;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/permissionx/Permission {
+	public abstract fun getId-NsgIiOg ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$ActivityRecognition : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$ActivityRecognition;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$AnswerPhoneCalls : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$AnswerPhoneCalls;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$AudioMedia : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$AudioMedia;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/permissionx/Permission$Bluetooth : io/github/ahmadrahahleh91/permissionx/Permission {
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Bluetooth$Advertise : io/github/ahmadrahahleh91/permissionx/Permission$Bluetooth {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Bluetooth$Advertise;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Bluetooth$Connect : io/github/ahmadrahahleh91/permissionx/Permission$Bluetooth {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Bluetooth$Connect;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Bluetooth$Scan : io/github/ahmadrahahleh91/permissionx/Permission$Bluetooth {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Bluetooth$Scan;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$BodySensors : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$BodySensors;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Calendar : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Calendar;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$CallPhone : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$CallPhone;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Camera : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Camera;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Contacts : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Contacts;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$LocalNetwork : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$LocalNetwork;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Location : io/github/ahmadrahahleh91/permissionx/Permission {
+	public fun <init> (Lio/github/ahmadrahahleh91/permissionx/LocationPrecision;Z)V
+	public synthetic fun <init> (Lio/github/ahmadrahahleh91/permissionx/LocationPrecision;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/ahmadrahahleh91/permissionx/LocationPrecision;
+	public final fun component2 ()Z
+	public final fun copy (Lio/github/ahmadrahahleh91/permissionx/LocationPrecision;Z)Lio/github/ahmadrahahleh91/permissionx/Permission$Location;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/Permission$Location;Lio/github/ahmadrahahleh91/permissionx/LocationPrecision;ZILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/Permission$Location;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBackground ()Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public final fun getPrecision ()Lio/github/ahmadrahahleh91/permissionx/LocationPrecision;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$ManifestOnly : io/github/ahmadrahahleh91/permissionx/Permission {
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-NsgIiOg ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy-hOlHVPo (Ljava/lang/String;Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/Permission$ManifestOnly;
+	public static synthetic fun copy-hOlHVPo$default (Lio/github/ahmadrahahleh91/permissionx/Permission$ManifestOnly;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/Permission$ManifestOnly;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public final fun getManifestPermission ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Microphone : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Microphone;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$NearbyWifi : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$NearbyWifi;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Notifications : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Notifications;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Privileged : io/github/ahmadrahahleh91/permissionx/Permission {
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-NsgIiOg ()Ljava/lang/String;
+	public final fun copy-VUja5fU (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/Permission$Privileged;
+	public static synthetic fun copy-VUja5fU$default (Lio/github/ahmadrahahleh91/permissionx/Permission$Privileged;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/Permission$Privileged;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$ReadCallLog : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$ReadCallLog;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$ReadPhoneNumbers : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$ReadPhoneNumbers;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$ReadPhoneState : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$ReadPhoneState;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$ReadSms : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$ReadSms;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$ReceiveSms : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$ReceiveSms;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Runtime : io/github/ahmadrahahleh91/permissionx/Permission {
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-NsgIiOg ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy-hOlHVPo (Ljava/lang/String;Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/Permission$Runtime;
+	public static synthetic fun copy-hOlHVPo$default (Lio/github/ahmadrahahleh91/permissionx/Permission$Runtime;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/Permission$Runtime;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public final fun getManifestPermission ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$SendSms : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$SendSms;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/permissionx/Permission$Special : io/github/ahmadrahahleh91/permissionx/Permission {
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Special$DrawOverOtherApps : io/github/ahmadrahahleh91/permissionx/Permission$Special {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Special$DrawOverOtherApps;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Special$ExactAlarms : io/github/ahmadrahahleh91/permissionx/Permission$Special {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Special$ExactAlarms;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Special$FullScreenIntent : io/github/ahmadrahahleh91/permissionx/Permission$Special {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Special$FullScreenIntent;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Special$IgnoreBatteryOptimizations : io/github/ahmadrahahleh91/permissionx/Permission$Special {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Special$IgnoreBatteryOptimizations;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Special$InstallUnknownApps : io/github/ahmadrahahleh91/permissionx/Permission$Special {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Special$InstallUnknownApps;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Special$ManageAllFiles : io/github/ahmadrahahleh91/permissionx/Permission$Special {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Special$ManageAllFiles;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Special$ModifySystemSettings : io/github/ahmadrahahleh91/permissionx/Permission$Special {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Special$ModifySystemSettings;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Special$NotificationListener : io/github/ahmadrahahleh91/permissionx/Permission$Special {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Special$NotificationListener;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Special$NotificationPolicy : io/github/ahmadrahahleh91/permissionx/Permission$Special {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Special$NotificationPolicy;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$Special$UsageAccess : io/github/ahmadrahahleh91/permissionx/Permission$Special {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$Special$UsageAccess;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$VisualMedia : io/github/ahmadrahahleh91/permissionx/Permission {
+	public fun <init> ()V
+	public fun <init> (ZZ)V
+	public synthetic fun <init> (ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Z
+	public final fun component2 ()Z
+	public final fun copy (ZZ)Lio/github/ahmadrahahleh91/permissionx/Permission$VisualMedia;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/Permission$VisualMedia;ZZILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/Permission$VisualMedia;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public final fun getImages ()Z
+	public final fun getVideos ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$WriteCallLog : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$WriteCallLog;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/Permission$WriteContacts : io/github/ahmadrahahleh91/permissionx/Permission {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/Permission$WriteContacts;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getId-NsgIiOg ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionAction : java/lang/Enum {
+	public static final field None Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+	public static final field OpenSettings Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+	public static final field Request Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+	public static final field ShowRationale Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+	public static fun values ()[Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionId {
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/PermissionId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/permissionx/PermissionPrompt {
+	public abstract fun getPermissions ()Ljava/util/List;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionPrompt$Rationale : io/github/ahmadrahahleh91/permissionx/PermissionPrompt {
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt$Rationale;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt$Rationale;Ljava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt$Rationale;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getPermissions ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionPrompt$RationaleBeforeRequest : io/github/ahmadrahahleh91/permissionx/PermissionPrompt {
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt$RationaleBeforeRequest;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt$RationaleBeforeRequest;Ljava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt$RationaleBeforeRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getPermissions ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionPrompt$SettingsRequired : io/github/ahmadrahahleh91/permissionx/PermissionPrompt {
+	public fun <init> (Ljava/util/List;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt$SettingsRequired;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt$SettingsRequired;Ljava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/PermissionPrompt$SettingsRequired;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getPermissions ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/permissionx/PermissionRequestHistory {
+	public abstract fun hasRequested (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+	public abstract fun markRequested (Lio/github/ahmadrahahleh91/permissionx/Permission;)V
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionResult {
+	public fun <init> (Lio/github/ahmadrahahleh91/permissionx/Permission;Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;Lio/github/ahmadrahahleh91/permissionx/Permission;)V
+	public synthetic fun <init> (Lio/github/ahmadrahahleh91/permissionx/Permission;Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;Lio/github/ahmadrahahleh91/permissionx/Permission;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/ahmadrahahleh91/permissionx/Permission;
+	public final fun component2 ()Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+	public final fun component3 ()Lio/github/ahmadrahahleh91/permissionx/Permission;
+	public final fun copy (Lio/github/ahmadrahahleh91/permissionx/Permission;Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/PermissionResult;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/PermissionResult;Lio/github/ahmadrahahleh91/permissionx/Permission;Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;Lio/github/ahmadrahahleh91/permissionx/Permission;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/PermissionResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBlockedBy ()Lio/github/ahmadrahahleh91/permissionx/Permission;
+	public final fun getPermission ()Lio/github/ahmadrahahleh91/permissionx/Permission;
+	public final fun getStatus ()Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/ahmadrahahleh91/permissionx/PermissionStatus {
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionStatus$Denied : io/github/ahmadrahahleh91/permissionx/PermissionStatus {
+	public fun <init> ()V
+	public fun <init> (Lio/github/ahmadrahahleh91/permissionx/PermissionAction;)V
+	public synthetic fun <init> (Lio/github/ahmadrahahleh91/permissionx/PermissionAction;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+	public final fun copy (Lio/github/ahmadrahahleh91/permissionx/PermissionAction;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Denied;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Denied;Lio/github/ahmadrahahleh91/permissionx/PermissionAction;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Denied;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getNextAction ()Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionStatus$Granted : io/github/ahmadrahahleh91/permissionx/PermissionStatus {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Granted;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionStatus$Limited : io/github/ahmadrahahleh91/permissionx/PermissionStatus {
+	public fun <init> (Lio/github/ahmadrahahleh91/permissionx/LimitedPermission;Lio/github/ahmadrahahleh91/permissionx/PermissionAction;)V
+	public synthetic fun <init> (Lio/github/ahmadrahahleh91/permissionx/LimitedPermission;Lio/github/ahmadrahahleh91/permissionx/PermissionAction;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/ahmadrahahleh91/permissionx/LimitedPermission;
+	public final fun component2 ()Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+	public final fun copy (Lio/github/ahmadrahahleh91/permissionx/LimitedPermission;Lio/github/ahmadrahahleh91/permissionx/PermissionAction;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Limited;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Limited;Lio/github/ahmadrahahleh91/permissionx/LimitedPermission;Lio/github/ahmadrahahleh91/permissionx/PermissionAction;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Limited;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDetail ()Lio/github/ahmadrahahleh91/permissionx/LimitedPermission;
+	public final fun getNextAction ()Lio/github/ahmadrahahleh91/permissionx/PermissionAction;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionStatus$Misconfigured : io/github/ahmadrahahleh91/permissionx/PermissionStatus {
+	public fun <init> (Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue;)V
+	public final fun component1 ()Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue;
+	public final fun copy (Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Misconfigured;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Misconfigured;Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Misconfigured;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getIssue ()Lio/github/ahmadrahahleh91/permissionx/ConfigurationIssue;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionStatus$NotRequired : io/github/ahmadrahahleh91/permissionx/PermissionStatus {
+	public static final field INSTANCE Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$NotRequired;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionStatus$Unavailable : io/github/ahmadrahahleh91/permissionx/PermissionStatus {
+	public fun <init> (Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;)V
+	public final fun component1 ()Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public final fun copy (Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Unavailable;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Unavailable;Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Unavailable;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getReason ()Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionStatusKt {
+	public static final fun isSatisfied (Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;)Z
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/PermissionsResult {
+	public fun <init> (Ljava/util/List;Ljava/util/Set;Z)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun component2 ()Ljava/util/Set;
+	public final fun component3 ()Z
+	public final fun copy (Ljava/util/List;Ljava/util/Set;Z)Lio/github/ahmadrahahleh91/permissionx/PermissionsResult;
+	public static synthetic fun copy$default (Lio/github/ahmadrahahleh91/permissionx/PermissionsResult;Ljava/util/List;Ljava/util/Set;ZILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/PermissionsResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun get (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/PermissionResult;
+	public final fun getCanContinue ()Z
+	public final fun getCompleted ()Z
+	public final fun getDeniedOptional ()Ljava/util/List;
+	public final fun getDeniedRequired ()Ljava/util/List;
+	public final fun getItems ()Ljava/util/List;
+	public final fun getRequired ()Ljava/util/Set;
+	public final fun getSettingsRequired ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/UnavailableReason : java/lang/Enum {
+	public static final field MissingRequestHost Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public static final field MissingSystemService Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public static final field NoResolvableSettingsActivity Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public static final field PolicyRestricted Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public static final field UnsupportedPermission Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public static final field UnsupportedSdk Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public static final field UnsupportedTargetSdk Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public static final field UserDisabled Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+	public static fun values ()[Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+}
+

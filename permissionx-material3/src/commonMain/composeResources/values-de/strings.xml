@@ -1,0 +1,20 @@
+<resources>
+    <string name="permissionx_action_allow">Zulassen</string>
+    <string name="permissionx_action_open_settings">Einstellungen öffnen</string>
+    <string name="permissionx_action_manage_access">Zugriff verwalten</string>
+    <string name="permissionx_action_continue">Weiter</string>
+    <string name="permissionx_action_not_now">Jetzt nicht</string>
+    <string name="permissionx_action_try_again">Erneut versuchen</string>
+    <string name="permissionx_recovery_title">Berechtigungen</string>
+    <string name="permissionx_rationale_title">Berechtigung erforderlich</string>
+    <string name="permissionx_rationale_before_description">Diese Funktion benötigt %1$s. Fahre fort, um das System nach der Berechtigung zu fragen.</string>
+    <string name="permissionx_rationale_description">Diese Funktion benötigt %1$s. Fahre fort, um das System erneut nach der Berechtigung zu fragen.</string>
+    <string name="permissionx_settings_title">Berechtigung in den Einstellungen aktivieren</string>
+    <string name="permissionx_settings_description">Das System kann den Berechtigungsdialog für %1$s nicht mehr anzeigen. Du kannst die Berechtigung in den Einstellungen aktivieren.</string>
+    <string name="permissionx_status_allowed">Zugelassen</string>
+    <string name="permissionx_status_not_required">Auf diesem Gerät nicht erforderlich</string>
+    <string name="permissionx_status_denied">Nicht zugelassen</string>
+    <string name="permissionx_status_limited">Eingeschränkter Zugriff</string>
+    <string name="permissionx_status_misconfigured">Die App-Konfiguration benötigt Aufmerksamkeit</string>
+    <string name="permissionx_status_unavailable">Auf diesem Gerät nicht verfügbar</string>
+</resources>

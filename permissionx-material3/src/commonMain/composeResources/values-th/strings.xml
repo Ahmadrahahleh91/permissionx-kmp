@@ -1,0 +1,9 @@
+<resources>
+    <string name="permissionx_action_allow">อนุญาต</string><string name="permissionx_action_open_settings">เปิดการตั้งค่า</string><string name="permissionx_action_manage_access">จัดการการเข้าถึง</string><string name="permissionx_action_continue">ดำเนินการต่อ</string><string name="permissionx_action_not_now">ไว้ภายหลัง</string><string name="permissionx_action_try_again">ลองอีกครั้ง</string><string name="permissionx_recovery_title">สิทธิ์</string><string name="permissionx_rationale_title">ต้องการสิทธิ์</string><string name="permissionx_rationale_before_description">ฟีเจอร์นี้ต้องใช้ %1$s ดำเนินการต่อเพื่อขอสิทธิ์จากระบบ</string><string name="permissionx_rationale_description">ฟีเจอร์นี้ต้องใช้ %1$s ดำเนินการต่อเพื่อขอสิทธิ์จากระบบ อีกครั้ง</string><string name="permissionx_settings_title">เปิดใช้สิทธิ์ในการตั้งค่า</string><string name="permissionx_settings_description">ระบบไม่สามารถแสดงกล่องขอสิทธิ์สำหรับ %1$s ได้อีก เปิดใช้ได้ในการตั้งค่า</string>
+    <string name="permissionx_status_allowed">อนุญาตแล้ว</string>
+    <string name="permissionx_status_not_required">ไม่จำเป็นบนอุปกรณ์นี้</string>
+    <string name="permissionx_status_denied">ไม่ได้รับอนุญาต</string>
+    <string name="permissionx_status_limited">การเข้าถึงแบบจำกัด</string>
+    <string name="permissionx_status_misconfigured">โปรดตรวจสอบการตั้งค่าแอป</string>
+    <string name="permissionx_status_unavailable">ไม่พร้อมใช้งานบนอุปกรณ์นี้</string>
+</resources>

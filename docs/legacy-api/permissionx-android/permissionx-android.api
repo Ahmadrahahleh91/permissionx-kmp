@@ -1,0 +1,278 @@
+public final class io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionChecker {
+  public static final java.lang.String READ_MEDIA_VISUAL_USER_SELECTED;
+    descriptor: Ljava/lang/String;
+  public static final java.lang.String ENABLED_NOTIFICATION_LISTENERS;
+    descriptor: Ljava/lang/String;
+  public static final java.lang.String ANDROID_MANIFEST_FILE;
+    descriptor: Ljava/lang/String;
+  public static final java.lang.String ANDROID_NAMESPACE;
+    descriptor: Ljava/lang/String;
+  public static final int NO_MAX_SDK;
+    descriptor: I
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionChecker(android.content.Context, io.github.ahmadrahahleh91.permissionx.PermissionRequestHistory);
+    descriptor: (Landroid/content/Context;Lio/github/ahmadrahahleh91/permissionx/PermissionRequestHistory;)V
+
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionChecker(android.content.Context, io.github.ahmadrahahleh91.permissionx.PermissionRequestHistory, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Landroid/content/Context;Lio/github/ahmadrahahleh91/permissionx/PermissionRequestHistory;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+  public final io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution resolution(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution;
+
+  public final boolean hasRequested(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+
+  public final void markRequestStarted(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)V
+
+  public final boolean shouldShowRationale(android.app.Activity, io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Landroid/app/Activity;Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionStatus check(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public final io.github.ahmadrahahleh91.permissionx.PermissionStatus check(io.github.ahmadrahahleh91.permissionx.Permission, android.app.Activity);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;Landroid/app/Activity;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+
+  public final boolean areAppNotificationsEnabled();
+    descriptor: ()Z
+
+  public final java.util.List<io.github.ahmadrahahleh91.permissionx.ConfigurationIssue> manifestIssues(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Ljava/util/List;
+
+  public final java.util.List<java.lang.String> runtimePermissions(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Ljava/util/List;
+
+  public static final java.util.Set access$getPERMISSION_TAGS$cp();
+    descriptor: ()Ljava/util/Set;
+}
+final class io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionChecker$Companion {
+  public final java.util.Set<java.lang.String> getPERMISSION_TAGS();
+    descriptor: ()Ljava/util/Set;
+
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionChecker$Companion(kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionChecker$WhenMappings {
+  public static final int[] $EnumSwitchMapping$0;
+    descriptor: [I
+}
+public interface io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution {
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$ManifestOnly implements io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution {
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$ManifestOnly(java.util.List<java.lang.String>);
+    descriptor: (Ljava/util/List;)V
+
+  public final java.util.List<java.lang.String> getPermissions();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> component1();
+    descriptor: ()Ljava/util/List;
+
+  public final io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$ManifestOnly copy(java.util.List<java.lang.String>);
+    descriptor: (Ljava/util/List;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$ManifestOnly;
+
+  public static io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$ManifestOnly copy$default(io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$ManifestOnly, java.util.List, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$ManifestOnly;Ljava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$ManifestOnly;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$NotRequired implements io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution {
+  public static final io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$NotRequired INSTANCE;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$NotRequired;
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Runtime implements io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution {
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Runtime(java.util.List<java.lang.String>, boolean, java.util.List<java.lang.String>);
+    descriptor: (Ljava/util/List;ZLjava/util/List;)V
+
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Runtime(java.util.List, boolean, java.util.List, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Ljava/util/List;ZLjava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+  public final java.util.List<java.lang.String> getPermissions();
+    descriptor: ()Ljava/util/List;
+
+  public final boolean getSupportsSelectedVisualMedia();
+    descriptor: ()Z
+
+  public final java.util.List<java.lang.String> getOptionalPermissions();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> component1();
+    descriptor: ()Ljava/util/List;
+
+  public final boolean component2();
+    descriptor: ()Z
+
+  public final java.util.List<java.lang.String> component3();
+    descriptor: ()Ljava/util/List;
+
+  public final io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Runtime copy(java.util.List<java.lang.String>, boolean, java.util.List<java.lang.String>);
+    descriptor: (Ljava/util/List;ZLjava/util/List;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$Runtime;
+
+  public static io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Runtime copy$default(io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Runtime, java.util.List, boolean, java.util.List, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$Runtime;Ljava/util/List;ZLjava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$Runtime;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Special implements io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution {
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Special(io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType, java.util.List<java.lang.String>, java.util.List<java.lang.String>);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;Ljava/util/List;Ljava/util/List;)V
+
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Special(io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType, java.util.List, java.util.List, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+  public final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType getType();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+
+  public final java.util.List<java.lang.String> getRequiredManifestPermissions();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> getRequiredAnyManifestPermission();
+    descriptor: ()Ljava/util/List;
+
+  public final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType component1();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+
+  public final java.util.List<java.lang.String> component2();
+    descriptor: ()Ljava/util/List;
+
+  public final java.util.List<java.lang.String> component3();
+    descriptor: ()Ljava/util/List;
+
+  public final io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Special copy(io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType, java.util.List<java.lang.String>, java.util.List<java.lang.String>);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;Ljava/util/List;Ljava/util/List;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$Special;
+
+  public static io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Special copy$default(io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Special, io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType, java.util.List, java.util.List, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$Special;Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;Ljava/util/List;Ljava/util/List;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$Special;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Unavailable implements io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution {
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Unavailable(io.github.ahmadrahahleh91.permissionx.UnavailableReason);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;)V
+
+  public final io.github.ahmadrahahleh91.permissionx.UnavailableReason getReason();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+
+  public final io.github.ahmadrahahleh91.permissionx.UnavailableReason component1();
+    descriptor: ()Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;
+
+  public final io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Unavailable copy(io.github.ahmadrahahleh91.permissionx.UnavailableReason);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$Unavailable;
+
+  public static io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Unavailable copy$default(io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution$Unavailable, io.github.ahmadrahahleh91.permissionx.UnavailableReason, int, java.lang.Object);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$Unavailable;Lio/github/ahmadrahahleh91/permissionx/UnavailableReason;ILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution$Unavailable;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public int hashCode();
+    descriptor: ()I
+
+  public boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolver {
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolver(int, int);
+    descriptor: (II)V
+
+  public io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolver(int, int, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (IIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+  public final io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolution resolve(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/android/AndroidPermissionResolution;
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.AndroidPermissionResolver$WhenMappings {
+  public static final int[] $EnumSwitchMapping$0;
+    descriptor: [I
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.PermissionSettingsNavigator {
+  public io.github.ahmadrahahleh91.permissionx.android.PermissionSettingsNavigator(android.content.Context);
+    descriptor: (Landroid/content/Context;)V
+
+  public final boolean open(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+
+  public final android.content.Intent intentFor(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Landroid/content/Intent;
+
+  public final java.util.List<android.content.Intent> intentsFor(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Ljava/util/List;
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.SharedPreferencesPermissionRequestHistory implements io.github.ahmadrahahleh91.permissionx.PermissionRequestHistory {
+  public static final java.lang.String PREFERENCES_NAME;
+    descriptor: Ljava/lang/String;
+  public io.github.ahmadrahahleh91.permissionx.android.SharedPreferencesPermissionRequestHistory(android.content.Context);
+    descriptor: (Landroid/content/Context;)V
+
+  public boolean hasRequested(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)Z
+
+  public void markRequested(io.github.ahmadrahahleh91.permissionx.Permission);
+    descriptor: (Lio/github/ahmadrahahleh91/permissionx/Permission;)V
+}
+final class io.github.ahmadrahahleh91.permissionx.android.SharedPreferencesPermissionRequestHistory$Companion {
+  public io.github.ahmadrahahleh91.permissionx.android.SharedPreferencesPermissionRequestHistory$Companion(kotlin.jvm.internal.DefaultConstructorMarker);
+    descriptor: (Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+}
+public final class io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType extends java.lang.Enum<io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType> {
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType DrawOverOtherApps;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType ModifySystemSettings;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType ExactAlarmSchedule;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType BackgroundLocationSettings;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType ManageAllFiles;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType InstallUnknownApps;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType NotificationPolicy;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType UsageAccess;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType NotificationListener;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType FullScreenIntent;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static final io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType IgnoreBatteryOptimizations;
+    descriptor: Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+  public static io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType[] values();
+    descriptor: ()[Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+
+  public static io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType valueOf(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lio/github/ahmadrahahleh91/permissionx/android/SpecialPermissionType;
+
+  public static kotlin.enums.EnumEntries<io.github.ahmadrahahleh91.permissionx.android.SpecialPermissionType> getEntries();
+    descriptor: ()Lkotlin/enums/EnumEntries;
+}
+

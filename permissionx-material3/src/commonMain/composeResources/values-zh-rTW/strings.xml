@@ -1,0 +1,9 @@
+<resources>
+    <string name="permissionx_action_allow">允許</string><string name="permissionx_action_open_settings">開啟設定</string><string name="permissionx_action_manage_access">管理存取權</string><string name="permissionx_action_continue">繼續</string><string name="permissionx_action_not_now">現在不要</string><string name="permissionx_action_try_again">再試一次</string><string name="permissionx_recovery_title">權限</string><string name="permissionx_rationale_title">需要權限</string><string name="permissionx_rationale_before_description">此功能需要 %1$s。繼續向系統 要求權限。</string><string name="permissionx_rationale_description">此功能需要 %1$s。繼續再次向系統 要求權限。</string><string name="permissionx_settings_title">在設定中啟用權限</string><string name="permissionx_settings_description">系統無法再顯示 %1$s 的權限對話方塊。你可以在設定中啟用權限。</string>
+    <string name="permissionx_status_allowed">已允許</string>
+    <string name="permissionx_status_not_required">此裝置不需要權限</string>
+    <string name="permissionx_status_denied">未允許</string>
+    <string name="permissionx_status_limited">有限存取權</string>
+    <string name="permissionx_status_misconfigured">需要檢查應用程式設定</string>
+    <string name="permissionx_status_unavailable">此裝置不支援</string>
+</resources>

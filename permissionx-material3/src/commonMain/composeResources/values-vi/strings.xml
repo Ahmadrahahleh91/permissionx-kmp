@@ -1,0 +1,9 @@
+<resources>
+    <string name="permissionx_action_allow">Cho phép</string><string name="permissionx_action_open_settings">Mở cài đặt</string><string name="permissionx_action_manage_access">Quản lý quyền truy cập</string><string name="permissionx_action_continue">Tiếp tục</string><string name="permissionx_action_not_now">Để sau</string><string name="permissionx_action_try_again">Thử lại</string><string name="permissionx_recovery_title">Quyền</string><string name="permissionx_rationale_title">Cần quyền truy cập</string><string name="permissionx_rationale_before_description">Tính năng này cần %1$s. Tiếp tục để yêu cầu quyền từ hệ thống.</string><string name="permissionx_rationale_description">Tính năng này cần %1$s. Tiếp tục để yêu cầu lại quyền từ hệ thống.</string><string name="permissionx_settings_title">Bật quyền trong Cài đặt</string><string name="permissionx_settings_description">Hệ thống không thể hiển thị lại hộp thoại quyền cho %1$s. Bạn có thể bật quyền trong Cài đặt.</string>
+    <string name="permissionx_status_allowed">Đã cho phép</string>
+    <string name="permissionx_status_not_required">Không cần trên thiết bị này</string>
+    <string name="permissionx_status_denied">Chưa cho phép</string>
+    <string name="permissionx_status_limited">Quyền truy cập hạn chế</string>
+    <string name="permissionx_status_misconfigured">Kiểm tra cấu hình ứng dụng</string>
+    <string name="permissionx_status_unavailable">Không khả dụng trên thiết bị này</string>
+</resources>

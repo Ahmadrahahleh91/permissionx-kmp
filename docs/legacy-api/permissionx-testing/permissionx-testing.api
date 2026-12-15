@@ -1,0 +1,13 @@
+public final class io/github/ahmadrahahleh91/permissionx/testing/FakePermissionState {
+	public fun <init> ()V
+	public final fun result (Ljava/util/Set;Ljava/util/Set;Z)Lio/github/ahmadrahahleh91/permissionx/PermissionsResult;
+	public static synthetic fun result$default (Lio/github/ahmadrahahleh91/permissionx/testing/FakePermissionState;Ljava/util/Set;Ljava/util/Set;ZILjava/lang/Object;)Lio/github/ahmadrahahleh91/permissionx/PermissionsResult;
+	public final fun set (Lio/github/ahmadrahahleh91/permissionx/Permission;Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;)V
+	public final fun status (Lio/github/ahmadrahahleh91/permissionx/Permission;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;
+}
+
+public final class io/github/ahmadrahahleh91/permissionx/testing/PermissionAssertionsKt {
+	public static final fun assertCanContinue (Lio/github/ahmadrahahleh91/permissionx/PermissionsResult;)Lio/github/ahmadrahahleh91/permissionx/PermissionsResult;
+	public static final fun assertDenied (Lio/github/ahmadrahahleh91/permissionx/PermissionStatus;)Lio/github/ahmadrahahleh91/permissionx/PermissionStatus$Denied;
+}
+
